@@ -1,18 +1,19 @@
 # What do good security people do as habits?
 * Build Anonymous profiles, using anonymous tools.
 * Have good tools available for most common project requirements.
-## Minimum email for class
+## Minimum: anonymous email for class activities
 * You can choose email vendors where you are anonymous to the world, but you are not anonymous to the email provider.
 * In most cases, you will be asked to provide a phone number. 
 * You are no longer anonymous to the email provider.
+* You may need to sign up for services using an email account = This is enough for class.
 ### Choose from the following providers
 * Do your own research.
-#### FREE
+### FREE
 * Proton https://account.proton.me/signup
 * Tuta https://tuta.com/pricing
 * AnonAddy (Anonymous Email Forwarding) https://addy.io/#pricing 
 * Mailfence https://mailfence.com/#pricing
-#### PAID
+### PAID
 * CounterMail https://countermail.com/?p=start
 * StartMail https://www.startmail.com/
 * ZohoMail https://www.zoho.com/mail/
