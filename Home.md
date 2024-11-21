@@ -1,6 +1,19 @@
 # Class Github links
+# (ISC)2
 ## CISSP
+## ISSAP
+## ISSMP
+# ECC
 ## CEH
 * https://github.com/deanbushmiller/CEH/
+# CompTIA
+## Pentest+
 ## SEC+
-## OTHER
+## CASP+
+## CYSA+
+## CLOUD+
+# Custom
+## AWS-SEC
+## ATTACK
+## SEC-ARCH
+# NICCS
