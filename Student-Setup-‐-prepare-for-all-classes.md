@@ -6,9 +6,14 @@
 * In most cases, you will be asked to provide a phone number. 
 * You are no longer anonymous to the email provider.
 * You may need to sign up for services using an email account = This is enough for class.
+* Warning some sign up services will not allow you to use free mail accounts
+### Creating the account
+* The account email should not be associated with any PII (personally identifiable information)
+* Be random but memorable like imarandomsecuritystudent@domain.com
 ### Choose from the following providers
 * Do your own research.
 ### FREE
+* Gmail 
 * Proton https://account.proton.me/signup
 * Tuta https://tuta.com/pricing
 * AnonAddy (Anonymous Email Forwarding) https://addy.io/#pricing 
