@@ -5,10 +5,11 @@
 * You can choose email vendors where you are anonymous to the world, but you are not anonymous to the email provider.
 * In most cases, you will be asked to provide a phone number. 
 * You are no longer anonymous to the email provider.
+* You might need to use a personal device
 * You may need to sign up for services using an email account = This is ALMOST enough for class.
 * Warning some sign up services will not allow you to use free mail accounts
 ## Minimum: free github account and access to github while in class
-* Use your anonymous email account to create a free account on GitHub https://github.com/signup?
+* Use your anonymous email account to create a free account on GitHub https://github.com/signup
 * You might need to use a personal device
 * To get the class links from your anonymous email send an email to my auto-mailer (that e-mail address will be given in class)
 ### Creating the account
