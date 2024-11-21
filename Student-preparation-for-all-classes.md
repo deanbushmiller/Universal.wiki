@@ -42,10 +42,14 @@
 * Privacy https://privacy.com/pricing
 * Check you bank
 ### Other partial options
-* cash app connected to prepaid visa
-* cryptocurrency (this is a whole other world)
-
+* Cash app connected to prepaid visa
+* Cryptocurrency (this is a whole other world)
 ## Tools
-* Free VS. Paid
-### Email
-* Free https://account.proton.me/signup
+* Depending upon your authentication method, you might be tied to a device in order to get access to class.
+> However, with mobile tethering and a laptop, you can get most things done.
+### Mobile tethering
+* This might be out of your price range
+### Laptop
+* If you are going to do local labs using virtual box
+> You need an Intel chipset / Apple silicon will not work.
+> MacBook Pro Retina 16-inch (2019) - Core i9 2.4 GHz - 64 GB - SSD 1 TB $750 U.S.
