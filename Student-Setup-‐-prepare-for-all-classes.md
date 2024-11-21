@@ -27,9 +27,16 @@
 ## Order is important
 * You need creditcard, payment services, phone/SMS, an internet connect, & email
 * Creditcards - prepaid vs rechargeables
-### prepaid
+### All in one service (virtual phone, creditcard, email)
+* Ironvest https://ironvest.com/pricing/
+### Prepaid
 * They run out so expect to reset
-### cryptocurrency
+### Rechargeables (virtual credit card)
+* Privacy https://privacy.com/pricing
+* Check you bank
+### Other partial options
+* cash app connected to prepaid visa
+* cryptocurrency (this is a whole other world)
 
 ## Tools
 * Free VS. Paid
