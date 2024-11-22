@@ -1,6 +1,7 @@
 # Class Github links
 # -(ISC)2-
 ## CISSP
+## CCSP
 ## ISSAP
 ## ISSMP
 # -ECC-
@@ -12,6 +13,8 @@
 ## CASP+
 ## CYSA+
 ## CLOUD+
+# -CSA-
+## CCSK
 # -Custom-
 ## AWS-SEC
 ## ATTACK
