@@ -14,3 +14,6 @@
 * The goal is for a lab to cost less than $2 per hour per student
 # Before navigating to the particular class
 * Watch these videos
+* AWS-SEC labs are different please (there are no images yet) https://github.com/deanbushmiller/aws-sec-e11/wiki/1-New-AWS-Account-Security
+* When you need to build up and copy labs for cloud formation https://vimeo.com/manage/videos/941430484
+* 
